@@ -202,6 +202,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Astral Party · Updated 2026-12-03 · Shared under the MIT License*
+*Astral Party · Updated 2026-12-05 · Shared under the MIT License*
 
-<!-- rev 2026-12-03 -->
+<!-- rev 2026-12-05 -->
